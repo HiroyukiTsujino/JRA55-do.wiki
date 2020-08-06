@@ -2,9 +2,11 @@
 
 ### Getting latest COBE-SST
 
-Get latest COBE-SST files from below and put it in the ${COBESST}/daily/grib directory.
+Get latest daily COBE-SST files from below and put it in the ${COBESST}/daily/grib directory.
 
 <https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/cobesst_daily/>
+
+Note: We will also put monthly mean data in the similar path soon.
 
 ### Pre-processing
 
@@ -21,7 +23,6 @@ Decode the obtained file from GRIB to flatbinary (GrADs).
 ### Create intermediate netCDF files in preparation for input4MIPs
 
 * In **anl/grd2nc_g_intput4mip** directory, compile .grd2nc_g.
-
 * In **for_omip** directory
-* `$ ./create_netcdf_cobesst.sh 2018 2018 12Sep2018 249`
-  * → ../linkdir/product/support/netCDF/[sst,ice].COBESST.2018.12Sep2018.nc
+* `$ ./create_netcdf_cobesst.sh 2018 2018 12Sep2018 249` (Specify the end day of available data)
+  * → ../linkdir/products/support/netCDF/[sst,ice].COBESST.2018.12Sep2018.nc
