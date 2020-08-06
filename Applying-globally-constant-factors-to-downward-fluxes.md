@@ -1,5 +1,5 @@
 
-## Apply temporary and globally constant factors to downward fluxes to achieve globally balanced ocean fluxes
+## Apply temporary and globally constant factors to downward fluxes to achieve globally balanced flux over the ocean surface
 
 ### Downward Radiation
 
