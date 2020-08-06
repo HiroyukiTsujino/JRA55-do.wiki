@@ -3,19 +3,18 @@
 ### Getting the update of JRA-55 
 
 * Get the following 3-hourly data obtained from the forecast phase of JRA-55 **on a reduced TL319 grid**.
-  * fcst_surf
-  * fcst_phy2m
-  * fcst_phyland
-  * ice
-
-* After getting updates of JRA-55, edit the following file to specify the path to the obtained data.
-  * extract_jra55/process_year_last.sh
-* Also get the land-sea mask data from JRA-55 and put it in the ${DATADIR}/work/const. The land-sea mask can be decoded by the following procedures.
+  * **fcst_surf** (Hist/Daily/fcst_surf/YYYYMM/fcst_surf.YYYYMMDDhh)
+  * **fcst_phy2m** (Hist/Daily/fcst_phy2m/YYYYMM/fcst_phy2m.YYYYMMDDhh)
+  * **ice** (Hist/Daily/ice/YYYYMM/ice.YYYYMMDDhh)
+  * **fcst_phyland** (Hist/Daily/fcst_phyland/YYYYMM/fcst_phyland.YYYYMMDDhh)
+* After getting updates of JRA-55, edit the following files in the **extract_jra55** directory to specify the path to the obtained data.
+  * grib2flatbin_surf.sh, grib2flatbin_phy2m.sh, grib2flatbin_ice.sh (edit the entries for **orgdir**)
+* Also get the land-sea mask data from JRA-55 (**Const/TL319.grib**) and put it in the ${DATADIR}/work/const. The land-sea mask can be decoded by the following procedures.
 <pre>
    $ cd ${DATADIR}/work
    $ mkdir const
    $ cd ${HOMEDIR}/extract_jra55
-   $ ./grib2flatbin_mask.sh (Confirm that the target directories exist and make necessary edits)
+   $ ./grib2flatbin_mask.sh (Make sure that the target directory (orgdir) is correct and give necessary edits)
 </pre>
 
 * ToDo: Except for assessing the original JRA-55 and COBE-SST data, all scripts should be written with relative paths, using symbolic links from linkdir.
@@ -23,15 +22,15 @@
 ### Decode GRIB to make flat binary
 
 * In **extract_jra55** directory, execute 
-* `$ ./process_year_last.sh 2016 5 29` (When data is available to 29 May 2016 ... do not use process_year.sh in the same directory, because it processes unnecessary data)
+* `$ ./process_year_last.sh 2016 5 29` (When data is available to 29 May 2016. Do not use process_year.sh in the same directory, because it processes unnecessary data)
   * Output ⇒ ../linkdir/work/jra55fcst_3hr_TL319r (little_endian)
 
 ### Apply zonal 1-2-1 filter to winds
 
 * In **jra55_org_grid_calib** directory,
   * compile src/filter_wind_interannual.F90
-  * execute `$ ./filter_wind_interannual_latest_exec.sh 2020 1 1 2020 7 16` (If data is available to 15Jun2020, specify the one day after this date.)
-  * output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319r
+  * execute `$ ./filter_wind_interannual_latest_exec.sh 2020 1 1 2020 7 16` (If data is available to 15 June 2020, specify the day next of this date.)
+  * output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
 
 ### Regridding from reduced TL319 to normal TL319
 
