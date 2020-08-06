@@ -12,7 +12,7 @@ front:/mri-data/climate_1/Kai/COBE-SST から最新の日別値、月平均値 �
   * `$ ./make_sepmondata.sh 2020 2020`
     * → ../linkdir/COBESST/monthly/yyyymm 以下に 1ファイル1データの GrADs ファイルが作成される
 
-### Create netCDF file in preparation for input4MIPs
+### Create intermediate netCDF files in preparation for input4MIPs
 
 * anl/grd2nc_g_intput4mip ディレクトリで grd2nc_g をコンパイル。
 
