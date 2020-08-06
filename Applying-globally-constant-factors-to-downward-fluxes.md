@@ -24,4 +24,4 @@
   * `$ ./create_rain_update.sh v1_5 2019 1 1 2020 1 12`
   * Output ⇒ ../linkdir/work/version_1_5/grads/YYYY  (1 file for 1 year)
 
-This completes the entire adjustment processes of the downward fluxes.
+This completes the entire adjustment processes for the downward fluxes at the sea surface.
