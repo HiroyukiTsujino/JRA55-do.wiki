@@ -17,7 +17,7 @@
 <pre>
      $ cd ${DATADIR}
      $ tar xvfz JRA55-do-const-data.tgz
-     $ tar xvfz JRA55-do-corrfact-v1_3-v1_5.tgz
+     $ tar xvfz JRA55-do-corrfac-v1_3-v1_5.tgz
 </pre>
   * Create the following directories
     * **products** (to store dataset product)
