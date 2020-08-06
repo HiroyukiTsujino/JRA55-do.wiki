@@ -4,7 +4,7 @@
 
 * ホームディレクトリに JRA55-do 作成パッケージを clone
 <pre>
-  $ git clone https://tk2-214-16786.vs.sakura.ne.jp/git_repos/ocean/jra55_for_ogcm JRA55-do
+  $ git clone https://github.com/HiroyukiTsujino/JRA55-do JRA55-do
 </pre>
   * ホーム領域に展開した JRA55-do ディレクトリを HOMEDIR と呼ぶこととする。
 
@@ -21,9 +21,9 @@
 </pre>
 
 * データ領域に COBESST ディレクトリを作成（例 /data/htsujino/COBESST）
-** daily, monthly ディレクトリを作成
-** daily ディレクトリで grads, netCDF ディレクトリを作成
-** monthly ディレクトリで grads, yyyymm ディレクトリを作成 
+  * daily, monthly ディレクトリを作成
+  * daily ディレクトリで grads, netCDF ディレクトリを作成
+  * monthly ディレクトリで grads, yyyymm ディレクトリを作成 
 
 * ${HOMEDIR}/JRA55-do/linkdir から corrfact, products, work, data へシンボリックリンクを張る。
 * ${HOMEDIR}/setting に macros.make を準備する
