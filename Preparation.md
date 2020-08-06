@@ -28,7 +28,7 @@
   * jra55fcst_filt_3hr_TL319r
   * jra55fcst_filt_3hr_TL319
 
-## COBE-SST
+## Space for saving COBE-SST
 
 * In a storage region creat a directory for storing COBE-SST.
   * Hereafter, this directory is referred to as `COBESST`.
