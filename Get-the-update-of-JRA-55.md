@@ -9,7 +9,7 @@
    $ cd ${DATADIR}/work
    $ mkdir const
    $ cd ${HOMEDIR}/extract_jra55
-   $ ./grib2flatbin_mask.sh (適宜ディレクトリ確認・編集の上)
+   $ ./grib2flatbin_mask.sh (Confirm that the target directories exist and make necessary edits)
 </pre>
 
 ### Deconding GRIB to flat binary へ
@@ -28,10 +28,10 @@
 
 ### Regridding from reduced TL319 to normal TL319
 
-* jra55_org_grid_product ディレクトリ
-** ./red2reg_exec_raw_v1_0.sh 2018 2018 1 32 (風ベクトル以外) *注）年毎に処理をする*
-*** 出力 ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
-** ./red2reg_exec_raw_v1_0_wind.sh 2018 2018 1 32 (風ベクトル) *注）年毎に処理をする*
-*** 出力 ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
+* In **jra55_org_grid_product**
+  * '$ ./red2reg_exec_raw_v1_0.sh 2018 2018 1 32` (風ベクトル以外) *注）年毎に処理をする*
+  * Output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
+  * `$ ./red2reg_exec_raw_v1_0_wind.sh 2018 2018 1 32' (風ベクトル) *注）年毎に処理をする*
+  * Output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
 
-* ../linkdir/work/jra55fcst_3hr_TL319 から jra55fcst_filt_3hr_TL319 へシンボリックリンクを張っておく。
+* Make symbolic link from ./linkdir/work/jra55fcst_3hr_TL319 to jra55fcst_filt_3hr_TL319
