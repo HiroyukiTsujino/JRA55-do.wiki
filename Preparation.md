@@ -1,29 +1,58 @@
-* Copy the JRA55-do package to your home directory.
+## Codes/Scripts to process data
+
+* Clone the JRA55-do package to your home directory.
 <pre>
   $ git clone https://github.com/HiroyukiTsujino/JRA55-do JRA55-do
 </pre>
-  * ホーム領域に展開した JRA55-do ディレクトリを HOMEDIR と呼ぶこととする。
+  * Hereafter, **JRA55-do** directory in the home region is referred to as `HOMEDIR`.
 
-* データ領域に JRA55-do ディレクトリを作成 (例 /data/htsujino/JRA55-do)
-  * データ領域に作成した JRA55-do ディレクトリを DATADIR と呼ぶこととする。
-  * 配下に corrfac（調整ファクター）, products（製品）, work（作業）, data（データ処理用入力データ） ディレクトリを作成
-  * work ディレクトリに以下のディレクトリを作成
-    * jra55fcst_3hr_TL319r
-    * jra55fcst_filt_3hr_TL319r
-    * jra55fcst_filt_3hr_TL319
-  * data ディレクトリに必要なデータをコピー（以後、こちらの方をマスターコピーとする）
+## Constant data (mask, adjustment factor) used for processing
+
+* Create a directory in a storage region for constant data used for processing (e.g., JRA55-do-data)
+  * Hereafter, **JRA55-do-data** directory in the storage region is referred to as `DATADIR`.
+
+* In `DATADIR`,
+  * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/constant_data/JRA55-do-const-data.tgz and extract constant data (**data** directory will be created).
+  * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/correction_factors/JRA55-do-corrfac-v1_3-v1_5.tgz and extract correction factors (**corrfac** directory will be created),
 <pre>
-  $ rsync -auv glb193:/work116/htsujino/SURF_FLUX/data ./data
+     $ cd ${DATADIR}
+     $ tar xvfz JRA55-do-const-data.tgz
+     $ tar xvfz JRA55-do-corrfact-v1_3-v1_5.tgz
+</pre>
+  * Create the following directories
+    * **products** (to store dataset product)
+    * **work** (to store temporary files for processing)
+
+* In **work** directory, create the following directories
+  * jra55fcst_3hr_TL319r
+  * jra55fcst_filt_3hr_TL319r
+  * jra55fcst_filt_3hr_TL319
+
+## COBE-SST
+
+* In a storage region creat a directory for storing COBE-SST.
+  * Hereafter, this directory is referred to as `COBESST`.
+* In `COBESST`, create **daily** and **monthly** directories.
+  * In **daily** directory, create **grib**, **grads**, and **netCDF** direcotories
+  * In **monthly** directory, create **grads** and **yyyymm** directolies 
+
+## Make symbolic links to data directories from `HOMEDIR`/linkdir
+
+<pre>
+  $ cd ${HOMEDIR}
+  $ cd linkdir
+  $ ln -s ${DATADIR}/corrfac corrfac
+  $ ln -s ${DATADIR}/data data
+  $ ln -s ${DATADIR}/work work
+  $ ln -s ${DATADIR}/products products
+  $ ln -s ${COBESST} COBESST
 </pre>
 
-* データ領域に COBESST ディレクトリを作成（例 /data/htsujino/COBESST）
-  * daily, monthly ディレクトリを作成
-  * daily ディレクトリで grads, netCDF ディレクトリを作成
-  * monthly ディレクトリで grads, yyyymm ディレクトリを作成 
+## Set environment variables that suit your operating system.
 
-* ${HOMEDIR}/JRA55-do/linkdir から corrfact, products, work, data へシンボリックリンクを張る。
-* ${HOMEDIR}/setting に macros.make を準備する
+* Put `macros.make` in ${HOMEDIR}/setting
 <pre>
+  $ cd ${HOMEDIR}
   $ cd settings
-  $ ln -s sample/macros.make.front.cx2550 marcos.make
+  $ ln -s sample/macros.make.front.cx2550 marcos.make # for MRI-CX2550
 </pre>
