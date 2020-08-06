@@ -1,5 +1,3 @@
-# Preparation
-
 * Copy the JRA55-do package to your home directory.
 <pre>
   $ git clone https://github.com/HiroyukiTsujino/JRA55-do JRA55-do
