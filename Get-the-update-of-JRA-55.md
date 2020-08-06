@@ -2,8 +2,8 @@
  
 ### Getting the update of JRA-55 
 
-* JRA-55 は front:/mri-data/jra-55 に保存されているため、front での処理ではそのまま使うことにする。
-* それ以外にはスクリプトに絶対パスを用いない。(linkdir からのリンクとする)
+* After getting updates of JRA-55, edit the following file to indicate the path to the acquired data.
+* ToDo: Except for assessing the original JRA-55 and COBE-SST data, all scripts should be written with relative paths, using symbolic links from linkdir.
 * Get the land-sea mask data.
 <pre>
    $ cd ${DATADIR}/work
