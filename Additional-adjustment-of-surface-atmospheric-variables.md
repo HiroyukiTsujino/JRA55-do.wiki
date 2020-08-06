@@ -17,5 +17,5 @@ Note: Daily COBE-SST data is used to determine the region completely covered wit
 
 * Make symbolic link from `../linkdir/work/jra55fcst_v1_3_prod4_3hr_TL319` to `jra55fcst_v1_3_prod3_3hr_TL319/YYYYMM`
 
-This completes the adjustment processes of surface atmospheric variables.
+This completes the adjustment processes for surface atmospheric variables.
 
