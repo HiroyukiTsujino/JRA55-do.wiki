@@ -1,8 +1,8 @@
-# JRA55-do v1.5 海面データの更新
+# Updating surface atmospheric data of JRA55-do v1.5
 
-## 準備
+## Preparation
 
-* ホームディレクトリに JRA55-do 作成パッケージを clone
+* Copy the JRA55-do package to your home directory.
 <pre>
   $ git clone https://github.com/HiroyukiTsujino/JRA55-do JRA55-do
 </pre>
