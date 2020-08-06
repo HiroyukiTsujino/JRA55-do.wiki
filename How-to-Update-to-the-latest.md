@@ -1,7 +1,7 @@
 # Updating surface atmospheric data of JRA55-do v1.5
 
 0. [[Preparation]]
-1. [[Getting the update and initial processing of JRA-55|Get the update of JRA-55]]
+1. [[Getting the update and initial processing of 3-hourly JRA-55|Get the update of JRA-55]]
 2. [[Getting the update and initial processing of daily COBESST|Get the update of COBESST]]
 3. [[Adjustment of surface atmospheric variables|Adjustment of surface atmospheric variables]]
 4. [[Adjustment of downward radiation fluxes|Adjustment of downward radiation fluxes]]
