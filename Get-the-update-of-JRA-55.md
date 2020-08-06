@@ -15,16 +15,16 @@
 ### Deconding GRIB to flat binary へ
 
 * extract_jra55 directory
-* @$ ./process_year_last.sh 2016 5 29@ を実行(2016年5月29日まで処理する場合 ... 同じディレクトリにある、process_year.sh は余分な処理をするので使用しない)
-** 出力 ⇒ ../linkdir/work/jra55fcst_3hr_TL319r に出力される（little_endian）
+* `$ ./process_year_last.sh 2016 5 29` を実行(2016年5月29日まで処理する場合 ... 同じディレクトリにある、process_year.sh は余分な処理をするので使用しない)
+  * output ⇒ ../linkdir/work/jra55fcst_3hr_TL319r (little_endian)
 
 ### Apply zonal 1-2-1 filter to winds
 
 * jra55_org_grid_calib directory
-** src/filter_wind_interannual.F90
+  * src/filter_wind_interannual.F90
 
-* @$ ./filter_wind_interannual_latest_exec.sh 2020 1 1 2020 7 16@ (2020年7月15日までの処理を行う場合(１日後までを指定))
-** 出力 ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319r
+* `$ ./filter_wind_interannual_latest_exec.sh 2020 1 1 2020 7 16` (If data is available to 15Jun2020, specify the one day after this date.)
+  * output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319r
 
 ### Regridding from reduced TL319 to normal TL319
 
