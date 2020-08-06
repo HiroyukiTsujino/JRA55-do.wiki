@@ -40,4 +40,4 @@
   * `$ ./red2reg_exec_raw_v1_0_wind.sh 2018 2018 1 32' (wind vectors) # Note: Process 1 year by one operation.
   * Output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
 
-* Make symbolic link from ./linkdir/work/jra55fcst_3hr_TL319 to jra55fcst_filt_3hr_TL319
+* In **${DATADIR}/work**, make symbolic link from **jra55fcst_3hr_TL319** to **jra55fcst_filt_3hr_TL319**
