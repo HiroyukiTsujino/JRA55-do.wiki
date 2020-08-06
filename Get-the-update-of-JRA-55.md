@@ -19,7 +19,7 @@
 
 * ToDo: Except for assessing the original JRA-55 and COBE-SST data, all scripts should be written with relative paths, using symbolic links from linkdir.
 
-### Decode GRIB to make flat binary
+### Decode GRIB and make flat binary
 
 * In **extract_jra55** directory, execute 
 * `$ ./process_year_last.sh 2016 5 29` (When data is available to 29 May 2016. Do not use process_year.sh in the same directory, because it processes unnecessary data)
