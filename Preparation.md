@@ -37,7 +37,7 @@
 * Directory structure for `DATADIR` = **JRA55-do-data** should look like the following.
 <pre>
  JRA55-do-data
-   + const
+   + data
    + corrfac
    + work
    |   + jra55fcst_3hr_TL319r
