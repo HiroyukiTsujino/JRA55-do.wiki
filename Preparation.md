@@ -19,7 +19,8 @@
      $ tar xvfz JRA55-do-const-data.tgz
      $ tar xvfz JRA55-do-corrfac-v1_3-v1_5.tgz
 </pre>
-  * Create the following directories
+
+* Additionally in `DATADIR`, create the following directories
     * **products** (to store dataset product)
     * **work** (to store temporary files for processing)
 
@@ -28,13 +29,18 @@
   * jra55fcst_filt_3hr_TL319r
   * jra55fcst_filt_3hr_TL319
 
+* Also in **work* directory, make a symbolic link from jra55fcst_3hr_TL319 to jra55fcst_filt_3hr_TL319.
+<pre>
+  $ ln -s jra55fcst_filt_3hr_TL319 jra55fcst_3hr_TL319
+</pre>
+
 ## Space for saving COBE-SST
 
-* In a storage region creat a directory for storing COBE-SST.
+* In a storage region create a directory for storing COBE-SST.
   * Hereafter, this directory is referred to as `COBESST`.
 * In `COBESST`, create **daily** and **monthly** directories.
-  * In **daily** directory, create **grib**, **grads**, and **netCDF** direcotories
-  * In **monthly** directory, create **grads** and **yyyymm** directolies 
+  * In **daily** directory, create **grib**, **grads**, and **netCDF** directories
+  * In **monthly** directory, create **grads** and **yyyymm** directories
 
 ## Make symbolic links to data directories from `HOMEDIR`/linkdir
 
