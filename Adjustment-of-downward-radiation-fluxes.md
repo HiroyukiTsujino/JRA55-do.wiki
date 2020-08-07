@@ -2,9 +2,9 @@
 ## Adjustment of downward short wave and long wave radiation fluxes (Unchanged since version v0.7)
 ### Adjustment
 
-* In **jra55_org_grid_calib** directory
+* In **jra55_org_grid_calib** directory,
   * compile **src/calib_rad_interannual.F90**
-  * execute
+  * then execute
     * `$ ./calib_rad_interannual_update_exec.sh 2019 1 1 2020 1 12` # (Specify the date next of the last data) 
   * Output ⇒ ../linkdir/work/jra55fcst_v7_rad_3hr_TL319r
 
