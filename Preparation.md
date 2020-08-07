@@ -34,7 +34,7 @@
   $ ln -s jra55fcst_filt_3hr_TL319 jra55fcst_3hr_TL319
 </pre>
 
-* Directory structure for `DATADIR` = JRA55-do-data should look like the following.
+* Directory structure for `DATADIR` = **JRA55-do-data** should look like the following.
 <pre>
  JRA55-do-data
    + const
