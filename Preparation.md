@@ -34,7 +34,7 @@
   $ ln -s jra55fcst_filt_3hr_TL319 jra55fcst_3hr_TL319
 </pre>
 
-* Directory structure for `DATADIR` = **JRA55-do-data** should look like the following.
+* Directory structure for `DATADIR` (= **JRA55-do-data**) should look like the following.
 <pre>
  JRA55-do-data
    + data
@@ -78,7 +78,7 @@
   $ ln -s sample/macros.make.front.cx2550 marcos.make # for MRI-CX2550
 </pre>
 
-Overall, the structure `HOMEDIR` **= JRA55-do** should look like the following.
+Overall, the structure `HOMEDIR` (**= JRA55-do**) should look like the following.
 <pre>
  JRA55-do
    + linkdir
