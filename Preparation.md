@@ -69,6 +69,16 @@
   $ ln -s ${COBESST} COBESST
 </pre>
 
+<pre>
+ JRA55-do
+   + linkdir
+       + data -----> ${DATADIR}/data
+       +corrfac ---> ${DATADIR}/corrfac
+       + work -----> ${DATADIR}/work 
+       + products -> ${DATADIR}/products
+       + COBESST --> ${COBESST}
+</pre>
+
 ## Set environment variables that suit your operating system.
 
 * Put `macros.make` in ${HOMEDIR}/setting
