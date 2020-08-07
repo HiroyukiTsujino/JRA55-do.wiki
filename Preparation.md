@@ -87,6 +87,7 @@ Overall, the structure `HOMEDIR` **= JRA55-do** should look like the following.
    |   + work -----> ${DATADIR}/work 
    |   + products -> ${DATADIR}/products
    |   + COBESST --> ${COBESST}
+   |
    + settings
        + macros.make
 </pre>
