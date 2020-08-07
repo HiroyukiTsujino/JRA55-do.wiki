@@ -6,9 +6,12 @@
   * **fcst_surf** (Hist/Daily/fcst_surf/YYYYMM/fcst_surf.YYYYMMDDhh)
   * **fcst_phy2m** (Hist/Daily/fcst_phy2m/YYYYMM/fcst_phy2m.YYYYMMDDhh)
   * **ice** (Hist/Daily/ice/YYYYMM/ice.YYYYMMDDhh)
-  * **fcst_phyland** (Hist/Daily/fcst_phyland/YYYYMM/fcst_phyland.YYYYMMDDhh)
+  * **fcst_phyland** (Hist/Daily/fcst_phyland/YYYYMM/fcst_phyland.YYYYMMDDhh).
+    * This is used as input for the river routing model. If you do not intend to create river discharge data, **fcst_phyland** is not necessary.
 * After getting updates of JRA-55, edit the following files in the **extract_jra55** directory to specify the path (**orgdir**) to the obtained data.
-  * grib2flatbin_surf.sh, grib2flatbin_phy2m.sh, grib2flatbin_ice.sh (edit the entries for **orgdir**)
+  * grib2flatbin_surf.sh
+  * grib2flatbin_phy2m.sh
+  * grib2flatbin_ice.sh
 * Also get the land-sea mask data from JRA-55 (**Const/TL319.grib**) if you haven't and put it in the ${DATADIR}/work/const. The land-sea mask can be decoded by the following procedures.
 <pre>
    $ cd ${DATADIR}/work
