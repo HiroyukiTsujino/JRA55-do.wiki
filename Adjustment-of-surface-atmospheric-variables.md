@@ -47,7 +47,7 @@
 
 * In **jra55_org_grid_anl** directory, execute the following shell scripts.
   * `$ ./jra55fcst_filt_v1_3_actual_wind_exec.sh 2019 2019`
-  * `$ ./jra55fcst_filt_v1_3_actual_wind_exec.sh 2020 2020 1 11` (start and end date (of the year) of available data)
+  * `$ ./jra55fcst_filt_v1_3_actual_wind_exec.sh 2020 2020 1 11` # (first day, last day (of year) of the period when data are available)
   * Output → ../linkdir/work/jra55fcst_v1_3_prod1_3hr_TL319r
 
 ----------
@@ -56,7 +56,7 @@
 
 * In **jra55_org_grid_product** directory, execute the following shell scripts.
   * `$ ./red2reg_exec_v1_3.sh 2019 2019`
-  * `$ ./red2reg_exec_v1_3.sh 2020 2020 1 11` # (start and end day (of the year) for the period when data are available)
+  * `$ ./red2reg_exec_v1_3.sh 2020 2020 1 11` # (first day, last day (of year) of the period when data are available)
 
 * Note that red2reg_exec_v1_3.sh executes the following two shell scripts.
   * red2reg_exec_tmp_sph_v1_3.sh (tmp10m,sph10m)
