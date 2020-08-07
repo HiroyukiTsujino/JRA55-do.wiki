@@ -69,16 +69,6 @@
   $ ln -s ${COBESST} COBESST
 </pre>
 
-<pre>
- JRA55-do
-   + linkdir
-       + data -----> ${DATADIR}/data
-       +corrfac ---> ${DATADIR}/corrfac
-       + work -----> ${DATADIR}/work 
-       + products -> ${DATADIR}/products
-       + COBESST --> ${COBESST}
-</pre>
-
 ## Set environment variables that suit your operating system.
 
 * Put `macros.make` in ${HOMEDIR}/setting
@@ -86,4 +76,17 @@
   $ cd ${HOMEDIR}
   $ cd settings
   $ ln -s sample/macros.make.front.cx2550 marcos.make # for MRI-CX2550
+</pre>
+
+Overall, the structure `HOMEDIR` **= JRA55-do** should look like the following.
+<pre>
+ JRA55-do
+   + linkdir
+       + data -----> ${DATADIR}/data
+       + corrfac --> ${DATADIR}/corrfac
+       + work -----> ${DATADIR}/work 
+       + products -> ${DATADIR}/products
+       + COBESST --> ${COBESST}
+   + settings
+       + macros.make
 </pre>
