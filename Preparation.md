@@ -34,19 +34,7 @@
   $ ln -s jra55fcst_filt_3hr_TL319 jra55fcst_3hr_TL319
 </pre>
 
-* Directory structure for `DATADIR` (= **JRA55-do-data**) should look like the following.
-<pre>
- JRA55-do-data
-   + data
-   + corrfac
-   + work
-   |   + jra55fcst_3hr_TL319r
-   |   + jra55fcst_3hr_TL319 -----> jra55fcst_filt_3hr_TL319
-   |   + jra55fcst_filt_3hr_TL319r
-   |   + jra55fcst_filt_3hr_TL319
-   |
-   + products
-</pre>
+
 
 
 ## Space for saving COBE-SST
@@ -78,7 +66,9 @@
   $ ln -s sample/macros.make.front.cx2550 marcos.make # for MRI-CX2550
 </pre>
 
-Overall, the structure for `HOMEDIR` (**= JRA55-do**) should look like the following.
+## Summary
+
+* Overall, structure for `HOMEDIR` (**= JRA55-do**) should look like the following.
 <pre>
  JRA55-do
    + linkdir
@@ -90,4 +80,18 @@ Overall, the structure for `HOMEDIR` (**= JRA55-do**) should look like the follo
    |
    + settings
        + macros.make
+</pre>
+
+* Structure for `DATADIR` (= **JRA55-do-data**) should look like the following.
+<pre>
+ JRA55-do-data
+   + data
+   + corrfac
+   + work
+   |   + jra55fcst_3hr_TL319r
+   |   + jra55fcst_3hr_TL319 -----> jra55fcst_filt_3hr_TL319
+   |   + jra55fcst_filt_3hr_TL319r
+   |   + jra55fcst_filt_3hr_TL319
+   |
+   + products
 </pre>
