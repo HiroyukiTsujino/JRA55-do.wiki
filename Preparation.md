@@ -78,7 +78,7 @@
   $ ln -s sample/macros.make.front.cx2550 marcos.make # for MRI-CX2550
 </pre>
 
-Overall, the structure `HOMEDIR` (**= JRA55-do**) should look like the following.
+Overall, the structure for `HOMEDIR` (**= JRA55-do**) should look like the following.
 <pre>
  JRA55-do
    + linkdir
