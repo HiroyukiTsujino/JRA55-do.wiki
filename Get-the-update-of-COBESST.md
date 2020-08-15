@@ -2,11 +2,13 @@
 
 ### Getting latest COBE-SST
 
-Get latest daily COBE-SST files from below and put it in the ${COBESST}/daily/grib directory.
+* Get latest daily COBE-SST files from below and put it in the ${COBESST}/daily/grib directory.
 
-<https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/cobesst_daily/>
+  <https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/cobesst_daily/>
 
-Note: We will also put monthly mean data in the similar path soon.
+* Get latest monthly COBE-SST files from below and put it in the ${COBESST}/monthly/grib directory.
+
+  <https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/cobesst_monthly/>
 
 ### Pre-processing
 
