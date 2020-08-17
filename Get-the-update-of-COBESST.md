@@ -2,7 +2,8 @@
 
 ### Getting latest COBE-SST
 
-* **NOTE:** Users are kindly asked to use COBE-SST data downloaded from below exclusively for updating/verifying the JRA55-do dataset.
+* **NOTE:** 
+  * Users are kindly asked to use COBE-SST data downloaded from below exclusively for updating/verifying the JRA55-do dataset.
 
 * Get latest daily COBE-SST files from below and put it in the ${COBESST}/daily/grib directory.
 
