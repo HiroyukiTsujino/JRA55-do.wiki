@@ -89,6 +89,7 @@
 <pre>
  JRA55-do-data
    + data
+   + table.04
    + corrfac
    + work
    |   + jra55fcst_3hr_TL319r
