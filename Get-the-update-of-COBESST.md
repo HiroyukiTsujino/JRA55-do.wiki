@@ -28,8 +28,8 @@ Decode the obtained file from GRIB to flatbinary (GrADs).
 ### Create intermediate netCDF files in preparation for input4MIPs
 
 * **NOTE**:
-  * The following operation is not necessary if you do not proceed to generate CMORized COBESST files as available from input4MIPs.
-  * You may generate updated JRA55-do data without using COBESST data formatted in netCDF.
+  * The following operation is not necessary if you do not need to have COBE-SST data in a CMORized format as distributed from input4MIPs.
+  * You may update JRA55-do without using COBESST data formatted in netCDF or CMOR.
 
 * In **anl/grd2nc_g_intput4mip** directory, compile `grd2nc_g`.
 * In **for_omip** directory
