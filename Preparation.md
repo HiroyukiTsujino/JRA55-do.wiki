@@ -38,8 +38,8 @@
 
 ## Space for saving COBE-SST
 
-* In a storage region create a directory for storing COBE-SST.
-  * Hereafter, this directory is referred to as `COBESST`.
+* In a storage region create a directory for storing COBE-SST (e.g., COBESST).
+  * Hereafter, **COBESST** is referred to as `COBESST`.
 * In `COBESST`,
   * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/cobesst_constant_data/COBESST-const-data.tgz and extract constant data for COBESST (**data** directory will be created).
 <pre>
@@ -102,4 +102,19 @@
    |   + jra55fcst_filt_3hr_TL319
    |
    + products
+</pre>
+
+* Structure for `COBESST` (= **COBESST**) should look like the following.
+<pre>
+ COBESST
+   + data
+   + daily
+   |   + grib
+   |   + grads
+   |   + netCDF
+   |
+   + monthly
+       + grib
+       + grads
+       + yyyymm
 </pre>
