@@ -75,6 +75,7 @@
  JRA55-do
    + linkdir
    |   + data -----> ${DATADIR}/data
+   |   + table.04 -> ${DATADIR}/table.04
    |   + corrfac --> ${DATADIR}/corrfac
    |   + work -----> ${DATADIR}/work 
    |   + products -> ${DATADIR}/products
