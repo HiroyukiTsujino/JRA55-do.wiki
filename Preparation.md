@@ -13,10 +13,12 @@
 
 * In `DATADIR`,
   * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/constant_data/JRA55-do-const-data.tgz and extract constant data (**data** directory will be created).
+  * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/constant_data/JRA55-do-to-COBESST-table.tgz and extract mapping tables that  convert data from JRA55-do (TL319) grid to COBESST (1x1) grid (**table.04** directory will be created).
   * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/correction_factors/JRA55-do-corrfac-v1_3-v1_5.tgz and extract correction factors (**corrfac** directory will be created),
 <pre>
      $ cd ${DATADIR}
      $ tar xvfz JRA55-do-const-data.tgz
+     $ tar xvfz JRA55-do-to-COBESST-table.tgz
      $ tar xvfz JRA55-do-corrfac-v1_3-v1_5.tgz
 </pre>
 
@@ -34,13 +36,12 @@
   $ ln -s jra55fcst_filt_3hr_TL319 jra55fcst_3hr_TL319
 </pre>
 
-
-
-
 ## Space for saving COBE-SST
 
 * In a storage region create a directory for storing COBE-SST.
   * Hereafter, this directory is referred to as `COBESST`.
+* In `COBESST`,
+  * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/cobesst_constant_data/COBESST-constant-data.tgz and extract constant data for COBESST (**data** directory will be created).
 * In `COBESST`, create **daily** and **monthly** directories.
   * In **daily** directory, create **grib**, **grads**, and **netCDF** directories
   * In **monthly** directory, create **grads** and **yyyymm** directories
@@ -52,6 +53,7 @@
   $ cd linkdir
   $ ln -s ${DATADIR}/corrfac corrfac
   $ ln -s ${DATADIR}/data data
+  $ ln -s ${DATADIR}/table.04 table.04
   $ ln -s ${DATADIR}/work work
   $ ln -s ${DATADIR}/products products
   $ ln -s ${COBESST} COBESST
