@@ -42,6 +42,10 @@
   * Hereafter, this directory is referred to as `COBESST`.
 * In `COBESST`,
   * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/cobesst_constant_data/COBESST-const-data.tgz and extract constant data for COBESST (**data** directory will be created).
+<pre>
+     $ cd ${COBESST}
+     $ tar xvfz COBESST-const-data.tgz
+</pre>
 * In `COBESST`, create **daily** and **monthly** directories.
   * In **daily** directory, create **grib**, **grads**, and **netCDF** directories
   * In **monthly** directory, create **grads** and **yyyymm** directories
