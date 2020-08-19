@@ -31,7 +31,7 @@ Decode the obtained file from GRIB to flatbinary (GrADs).
   * The following operation is not necessary if you do not proceed to replicate CMORized COBESST files available from input4MIPs.
   * You may generate updated JRA55-do data without using COBESST data formatted in netCDF.
 
-* In **anl/grd2nc_g_intput4mip** directory, compile "<grd2nc_g>".
+* In **anl/grd2nc_g_intput4mip** directory, compile <grd2nc_g>.
 * In **for_omip** directory
 * `$ ./create_netcdf_cobesst.sh 2018 2018 12Sep2018 249` (Specify the end day of available data)
   * → ../linkdir/products/support/netCDF/[sst,ice].COBESST.2018.12Sep2018.nc
