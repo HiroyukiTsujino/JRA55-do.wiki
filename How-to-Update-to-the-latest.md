@@ -8,6 +8,14 @@
 5. [[Adjustment of precipitation fluxes|Adjustment of precipitation fluxes]]
 6. [[Additional adjustment of surface atmospheric variables|Additional adjustment of surface atmospheric variables]]
 7. [[Applying globally constant factors to downward fluxes|Applying globally constant factors to downward fluxes]]
-8. [[Create dataset product for input4MIPs|Create dataset product for input4MIPs]]
+
+# Updating river discharge data of JRA55-do v1.5
+
+1. [[Generating input runoff data for the river routing model|Generate input data for river model]]
+
+# CMORize data in preparation for input4MIPs
+
+0. [[Prepare python with latest CMOR| Prepare python environment]]
+1. [[Create dataset product for input4MIPs|Create dataset product for input4MIPs]]
 
 
