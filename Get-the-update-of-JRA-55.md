@@ -27,6 +27,9 @@
 * In **extract_jra55** directory, execute 
 * `$ ./process_year_last.sh 2016 5 29` (When data is available to 29 May 2016. Do not use process_year.sh in the same directory, because it processes unnecessary data)
   * Output ⇒ ../linkdir/work/jra55fcst_3hr_TL319r (little_endian)
+* Note that versions of wgrib may be using distinct grib tables. That is, a particular variable may have been given a different name depending on the version. For example,
+  * "total precipitation": "APCP" for wgrib v1.8.1.2a, "TPRAT" for wgrib v1.8.2
+  * "runoff": "WATR" for wgrib v1.8.1.2a, "ROF" for wgrib v1.8.2.
 
 ### Apply zonal 1-2-1 filter to winds
 
