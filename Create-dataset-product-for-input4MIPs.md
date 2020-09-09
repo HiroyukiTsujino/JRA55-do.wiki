@@ -36,10 +36,11 @@
 * Confirm that your python environment includes CMOR3.6.0. 
   * For building your own environment see <https://github.com/HiroyukiTsujino/JRA55-do/wiki/Prepare-python-environment>.
 
-* Go to **for_omip_cmor/input4MIPs-cmor-tables
+* Go to **for_omip_cmor/input4MIPs-cmor-tables** directory.
   * Make a symbolic link for input4MIPs_CV.json
 <pre>
-     $ ln -s input4MIPs_CV.json.trunk input4MIPs_CV.json # input4MIPs_CV.json.trunk should include an entry for "MRI-JRA55-do-1-5-0".
+     $ ln -s input4MIPs_CV.json.trunk input4MIPs_CV.json 
+     ### input4MIPs_CV.json.trunk should include an entry for "MRI-JRA55-do-1-5-0".
 </pre>
 * Go to **for_omip_cmor/MRI-JMA-JRA55-do-1-5-0** directory.
 * Make symbolic links to input/output directories (See also README.md there).
