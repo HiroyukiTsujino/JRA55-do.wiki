@@ -33,10 +33,12 @@
 
 ## CMORized files for input4MIPs
 
+* Confirm that your python environment that includes CMOR3.6.0.
+
 * In **for_omip_cmor/MRI-JMA-JRA55-do-1-5-0** directory
 
 * Make symbolic links to input/output directories (See also README.md there).
 * Edit paths to inputfile in runCmorAllWrite-1-5-0-update.py.
-* Make environment by executing `conda activate mypy37` (cmor version is 3.5.0)
+* Make environment by executing `conda activate mypy38` (cmor version is 3.6.0)
 * Execute runCmorAllWrite-1-5-0-update.py
   * Output → ../../linkdir/products/version_1_5/input4MIPs
