@@ -3,7 +3,7 @@
 
 * Directory: **for_mricom**
 
-### When data an entire year becomes available.
+### When data for an entire year becomes available.
 
 * Edit make_mricom.sh and make_TL319.sh for variables to be processed and input/output paths.
 * Execute `$ ./make_mricom.sh 2017 2017` (After editing variables to be processed.)
@@ -40,6 +40,6 @@
 * Make symbolic links to input/output directories (See also README.md there).
 * Edit paths to inputfile in runCmorAllWrite-1-5-0-update.py.
 * Comment out entries for variables that you have not prepared for CMORize (e.g., those variable fixed in time, climatology, supporting variables).
-* Activate your environment by executing for example `conda activate mypy38` (cmor version is 3.6.0)
+* Activate your python environment with the lastest CMOR by executing for example `conda activate mypy38`. (mypy38 = the name of your env with cmor)
 * Execute runCmorAllWrite-1-5-0-update.py
   * Output → ../../linkdir/products/version_1_5/input4MIPs
