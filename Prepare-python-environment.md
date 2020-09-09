@@ -4,7 +4,7 @@ In preparation for input4MIPs, data must be CMORized. In this package, this is d
 
 ### Installing Anaconda
 
-* Get Anaconda 3 installer for Linux (Anaconda3-2020.07-Linux-x86_64.sh) from https://www.anaconda.com/products/individual.
+* Get Anaconda 3 installer for Linux (Anaconda3-2020.07-Linux-x86_64.sh) from <https://www.anaconda.com/products/individual>.
 * Install Anaconda 3.
 <pre>
    $ bash ./Anaconda3-2020.07-Linux-x86_64.sh
