@@ -13,7 +13,7 @@ In preparation for input4MIPs, data must be CMORized. In this package, this is d
 <pre>
    $ conda config --set auto_activate_base false
 </pre>
-* Add search paths for python modules.
+* Add search paths for getting python modules.
 <pre>
    $ conda config --apend channels conda-forge
    $ conda config --get channels  # this is to check your search path
