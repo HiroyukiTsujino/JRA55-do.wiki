@@ -23,13 +23,12 @@ In preparation for input4MIPs, data must be CMORized. In this package, this is d
 
 ### Build your own environment with the latest CMOR
 
-* Create your customized python environment.
-
+* Create a python environment customized for your preference.
 <pre>
    $ conda create --name mypy38 python=3.8
 </pre>
 
-* Install necessary packages to use CMOR.
+* Install necessary packages to use CMOR in your enviroment (`mypy38`).
 <pre>
    $ conda activate mypy38
    $ conda install cmor
