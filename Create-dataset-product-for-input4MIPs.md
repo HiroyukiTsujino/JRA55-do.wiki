@@ -33,7 +33,7 @@
 
 ## CMORized files for input4MIPs
 
-* Confirm that your python environment that includes CMOR3.6.0.
+* Confirm that your python environment that includes CMOR3.6.0. [Prepare-python-environment]
 
 * In **for_omip_cmor/MRI-JMA-JRA55-do-1-5-0** directory
 
