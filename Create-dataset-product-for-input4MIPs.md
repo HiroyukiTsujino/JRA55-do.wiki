@@ -33,7 +33,8 @@
 
 ## CMORized files for input4MIPs
 
-* Confirm that your python environment includes CMOR3.6.0. See <https://github.com/HiroyukiTsujino/JRA55-do/wiki/Prepare-python-environment> for building such an environment.
+* Confirm that your python environment includes CMOR3.6.0. 
+  * For building your own environment see <https://github.com/HiroyukiTsujino/JRA55-do/wiki/Prepare-python-environment>.
 
 * Go to **for_omip_cmor/MRI-JMA-JRA55-do-1-5-0** directory.
 * Make symbolic links to input/output directories (See also README.md there).
