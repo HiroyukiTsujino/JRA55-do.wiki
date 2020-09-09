@@ -33,13 +33,12 @@
 
 ## CMORized files for input4MIPs
 
-* Confirm that your python environment that includes CMOR3.6.0. <https://github.com/HiroyukiTsujino/JRA55-do/wiki/Prepare-python-environment>.
+* Confirm that your python environment includes CMOR3.6.0. See <https://github.com/HiroyukiTsujino/JRA55-do/wiki/Prepare-python-environment> for building such an environment.
 
-* In **for_omip_cmor/MRI-JMA-JRA55-do-1-5-0** directory
-
+* Go to **for_omip_cmor/MRI-JMA-JRA55-do-1-5-0** directory.
 * Make symbolic links to input/output directories (See also README.md there).
 * Edit paths to inputfile in runCmorAllWrite-1-5-0-update.py.
-* Comment out entries for variables that you have not prepared for CMORize (e.g., those fixed in time, climatology, supporting variables).
-* Make environment by executing `conda activate mypy38` (cmor version is 3.6.0)
+* Comment out entries for variables that you have not prepared for CMORize (e.g., those variable fixed in time, climatology, supporting variables).
+* Activate your environment by executing for example `conda activate mypy38` (cmor version is 3.6.0)
 * Execute runCmorAllWrite-1-5-0-update.py
   * Output → ../../linkdir/products/version_1_5/input4MIPs
