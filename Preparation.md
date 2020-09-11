@@ -14,7 +14,7 @@
 * In `DATADIR`,
   * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/constant_data/JRA55-do-const-data.tgz and extract constant data (**data** directory will be created).
   * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/constant_data/JRA55-do-to-COBESST-table.tgz and extract mapping tables that  convert data from JRA55-do (TL319) grid to COBESST (1x1) grid (**table.04** directory will be created).
-  * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/correction_factors/JRA55-do-corrfac-v1_3-v1_5.tgz and extract correction factors (**corrfac** directory will be created),
+  * put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/correction_factors/v20200911/JRA55-do-corrfac-v1_3-v1_5_v20200911.tgz and extract correction factors (**corrfac** directory will be created),
 <pre>
      $ cd ${DATADIR}
      $ tar xvfz JRA55-do-const-data.tgz
