@@ -86,4 +86,6 @@
 
 * Activate your python environment with the lastest CMOR by executing for example `conda activate mypy38`. (mypy38 = the name of your env with cmor)
 * Execute runCmorAllWrite-1-5-0-update.py
-  * Output → ../../linkdir/products/version_1_5/input4MIPs
+  * Input ← ../../linkdir/products/version_1_5/netCDF (linked to input_atmos)
+  * Output → ../../linkdir/products/version_1_5/input4MIPs (linked to input4MIPs)
+
