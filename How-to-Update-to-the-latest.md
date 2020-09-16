@@ -16,7 +16,7 @@
 
 # CMORize data in preparation for input4MIPs
 
-0. [[Prepare python with the latest CMOR| Prepare python environment]]
+0. [[Prepare python environment with the latest CMOR| Prepare python environment]]
 1. [[Create dataset product for input4MIPs|Create dataset product for input4MIPs]]
 
 
