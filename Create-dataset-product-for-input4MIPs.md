@@ -40,12 +40,50 @@
   * Make a symbolic link for input4MIPs_CV.json
 <pre>
      $ ln -s input4MIPs_CV.json.trunk input4MIPs_CV.json 
-     ### input4MIPs_CV.json.trunk should include an entry for "MRI-JRA55-do-1-5-0".
+     ### NOTE: input4MIPs_CV.json.trunk should include an entry for "MRI-JRA55-do-1-5-0".
 </pre>
 * Go to **for_omip_cmor/MRI-JMA-JRA55-do-1-5-0** directory.
-* Make symbolic links to input/output directories (See also README.md there).
-* Edit paths to inputfile in runCmorAllWrite-1-5-0-update.py.
-* Comment out entries for variables that you have not prepared for CMORize (e.g., those variable fixed in time, climatology, supporting variables).
+* Make symbolic links to input/output directories for this operation (See also README.md there).
+  * input_atmos ---> JRA55-do main data
+  * input_suppl ---> JRA55-do supplemental data
+  * input_clim  ---> JRA55-do climatological data
+  * input_fx    ---> JRA55-do invariant data
+  * input4MIPs  ---> parent output directory for CMORized data for input4MIPs
+  * For example,
+<pre>
+    $ ln -s ../../linkdir/products/version_1_5/netCDF input_atmos
+    $ ln -s ../../linkdir/products/support/netCDF input_suppl
+   ($ ln -s ../../linkdir/products/clim/netCDF input_clim) ... Climatology data is usually unneeded for update.
+   ($ ln -s ../../linkdir/products/fx/netCDF input_fx)     ... Constant data (fixed in time) is usually unneeded for update.
+    $ ln -s ../../linkdir/products/version_1_5/input4MIPs input4MIPs
+</pre>
+* Edit paths to inputfile in **runCmorAllWrite-1-5-0-update.py**.
+  * For example,
+<pre>
+    inputDict = {}
+    inputDict['A3hrPt'] = {}
+    key = 'q_10'
+    inputDict['A3hrPt'][key] = {}
+    inputDict['A3hrPt'][key]['fileList'] = [
+            'input_atmos/q_10.2020.24jul2020.nc'  #  Edit this line to specify the path to your input file for specific humidity.
+            ]
+    inputDict['A3hrPt'][key]['inputVarName'] = 'huss_10m'
+    inputDict['A3hrPt'][key]['outputVarName'] = 'huss'
+    inputDict['A3hrPt'][key]['outputUnits'] = '1.0'
+    inputDict['A3hrPt'][key]['positive'] = ''
+    key = 'slp'
+    inputDict['A3hrPt'][key] = {}
+    inputDict['A3hrPt'][key]['fileList'] = [
+           'input_atmos/slp.2020.24jul2020.nc'  #  Edit this line to specify the path to your input file for sea level pressure.
+            ]
+    inputDict['A3hrPt'][key]['inputVarName'] = 'psl'
+    inputDict['A3hrPt'][key]['outputVarName'] = 'psl'
+    inputDict['A3hrPt'][key]['outputUnits'] = 'Pa'
+    inputDict['A3hrPt'][key]['positive'] = ''
+    .....
+</pre>
+* Also, comment out entries for variables that you have not prepared for CMORize (e.g., those variable fixed in time, climatology, supporting variables).
+
 * Activate your python environment with the lastest CMOR by executing for example `conda activate mypy38`. (mypy38 = the name of your env with cmor)
 * Execute runCmorAllWrite-1-5-0-update.py
   * Output → ../../linkdir/products/version_1_5/input4MIPs
