@@ -28,9 +28,11 @@ In preparation for input4MIPs, data must be CMORized. In this package, this is d
    $ conda create --name mypy38 python=3.8
 </pre>
 
-* Install necessary packages to use CMOR in your enviroment (`mypy38`).
+* Install necessary packages to use CMOR in your environment (`mypy38`).
 <pre>
    $ conda activate mypy38
+   $ conda install cdms2
+   $ conda update cdms2
    $ conda install cmor
 </pre>
 
