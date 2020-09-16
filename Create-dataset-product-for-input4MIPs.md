@@ -34,7 +34,7 @@
 ## CMORized files for input4MIPs
 
 * Confirm that your python environment includes CMOR3.6.0. 
-  * For building your own environment see <https://github.com/HiroyukiTsujino/JRA55-do/wiki/Prepare-python-environment>.
+  * For building your own environment, see <https://github.com/HiroyukiTsujino/JRA55-do/wiki/Prepare-python-environment>.
 
 * Go to **for_omip_cmor/input4MIPs-cmor-tables** directory.
   * Make a symbolic link for input4MIPs_CV.json
