@@ -22,7 +22,7 @@ Decode the obtained file from GRIB to flatbinary (GrADs).
     * → ../linkdir/COBESST/daily/grads (flat binary (GrADs) file)
   * `$ ./grib2grads_cobesst_monthly.sh 2020 2020`
     * → ../linkdir/COBESST/monthly/grads (flat binary (GrADs) file)
-  * `$ ./make_sepmondata.sh 2020 2020`
+  * `$ ./make_sepmondata.sh 2020 2020 8` # NOTE: Process one year in one operation. Specify the end of available months as the 3rd argument.
     * → ../linkdir/COBESST/monthly/yyyymm (flat binary (GrADs) file: 1 record for 1 file)
 
 ### Create intermediate netCDF files in preparation for input4MIPs
