@@ -41,9 +41,11 @@
 ### Regridding from reduced TL319 to normal TL319
 
 * In **jra55_org_grid_product** directory, execute
-  * '$ ./red2reg_exec_raw_v1_0.sh 2018 2018 1 32` (except for wind vectors) # Note: Process 1 year by one operation.
+  * '$ ./red2reg_exec_raw_v1_0.sh 2018 2018 1 32` (except for wind vectors) 
+    * Note: Process 1 year by one operation. Specify the first day (1) and the last day (32 for 01Feb) of the year to which data is available. 
   * Output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
-  * `$ ./red2reg_exec_raw_v1_0_wind.sh 2018 2018 1 32' (wind vectors) # Note: Process 1 year by one operation.
+  * `$ ./red2reg_exec_raw_v1_0_wind.sh 2018 2018 1 32' (wind vectors) 
+    * Note: Process 1 year by one operation. Specify the first day (1) and the last day (32 for 01Feb) of the year to which data is available. 
   * Output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
 
 * In **${DATADIR}/work**, make symbolic link from **jra55fcst_3hr_TL319** to **jra55fcst_filt_3hr_TL319**
