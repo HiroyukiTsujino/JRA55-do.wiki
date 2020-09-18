@@ -15,7 +15,7 @@
 
 ### Pre-processing
 
-Decode the obtained file from GRIB to flatbinary (GrADs).
+Decode the obtained file from GRIB to flat binary (GrADs).
 
 * In **cobesst** directory, execute make and then 
   * `$ ./grib2grads_cobesst_daily.sh 2020 2020`
