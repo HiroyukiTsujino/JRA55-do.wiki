@@ -36,7 +36,7 @@
 * In **jra55_org_grid_calib** directory,
   * compile src/filter_wind_interannual.F90
   * execute `$ ./filter_wind_interannual_latest_exec.sh 2020 1 1 2020 7 16` (If data is available to 15 June 2020, specify the day next of this date.)
-  * Output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319
+  * Output ⇒ ../linkdir/work/jra55fcst_filt_3hr_TL319r
 
 ### Regridding from reduced TL319 to normal TL319
 
