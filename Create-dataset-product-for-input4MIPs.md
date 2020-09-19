@@ -5,7 +5,7 @@
 
 ### When data for an entire year becomes available.
 
-* Edit make_mricom.sh and make_TL319.sh for variables to be processed and input/output paths.
+* Edit make_mricom.sh and `make_TL319.sh` for variables to be processed and input/output paths.
 * Execute `$ ./make_mricom.sh 2017 2017` (After editing variables to be processed.)
 
 ### When updating data in the middle of a year
