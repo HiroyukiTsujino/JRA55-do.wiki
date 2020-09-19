@@ -16,8 +16,8 @@
 ### Copy data to the "product" directory.
 
 * Output (newdir) →
-  * ../linkdir/work/version_1_5/grads (brtmp, ice 以外)
-  * ../linkdir/work/support/grads (brtmp, ice)
+  * ../linkdir/product/version_1_5/grads (brtmp, ice 以外)
+  * ../linkdir/product/support/grads (brtmp, ice)
 
 --------
 
