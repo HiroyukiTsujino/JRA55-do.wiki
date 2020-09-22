@@ -17,3 +17,14 @@
     * ../linkdir/river/data_etc/mask_CaaGrnArc.gd (マスクが6の格子については、runoff.YYYY のデータを消して、Bamber のデータで置き換える。)
   * 出力
     * ../linkdir/river/jra55-do-v1_4-river/liquid_runoff.YYYY (液相), solid_runoff.YYYY（固相）
+
+## Check globally averaged annual mean data
+
+* runoff ディレクトリ
+  * src/separated_runoff_noyrev.F90, namelist.separated_runoff_noyrev_jra55-do-v1_4_template を使用
+<pre>
+    $ `separated_runoff_noyrev_sum_v1_4.sh 1958 2019`
+</pre>
+  * 出力 → jra55-do-v1_4-sep ディレクトリ ... 想定通り（2000年以降の増加が目立つ）
+  * runoff_comp_v1_3_and_v1_4_latest.gs, greenland_total_ann_v1_3_and_v1_4_latest.gs
+    figs ディレクトリに png ファイルを作成
