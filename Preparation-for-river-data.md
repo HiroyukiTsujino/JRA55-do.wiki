@@ -21,7 +21,7 @@
 
 ## Data to create river discharge product for JRA55-do
 
-* In the JRA55-do storage region referred to as `DATADIR`, in [[JRA55-do preparation|Preparation]].
+* In the JRA55-do storage region referred to as `DATADIR` in [[JRA55-do preparation page|Preparation]],
   * Create a directory named `river`
   * Then, in `river`, put https://climate.mri-jma.go.jp/~htsujino/userspace/JRA55-do/repos/river_process/latest/JRA55-do-river-merge_v20200914.tgz and extract it.
   * Make symbolic link to `river` from JRA55-do `HOMEDIR`/linkdir
