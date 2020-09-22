@@ -29,6 +29,10 @@
 * ./create_netcdf_brtmp_ice.sh 2018 2018 07Feb2018 32
   * Output ⇒ ../linkdir/products/support/netCDF
 
+* ./create_netcdf_runoff_all_v1_5.sh 2020 2020 28Aug2020 237
+  * uses "liquid_runoff_v1_5_nc.sh_template" and "solid_runoff_v1_5_nc.sh_template"
+  * Output ⇒ ../linkdir/products/version_1_5/netCDF/[solid_runoff,liquid_runoff].2020.28Aug2020.nc
+
 --------
 
 ## CMORized files for input4MIPs
