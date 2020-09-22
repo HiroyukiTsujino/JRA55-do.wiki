@@ -1,6 +1,8 @@
 ## 6. Suzuki et al. (2018), Bamber et al. (2018), Depoorter et al. (2013) をマージして version 1.4 を作成
 
-### Make symbolic link to the 2012-2016 mean of Bamber et al. (2018) as the latest year data of discharge from Greenland
+### Make sure that a symbolic link is created to the 2012-2016 mean of Bamber et al. (2018) as the latest year data of discharge from Greenland
+
+* ../linkdir/river/Bamber_et_al_2018_025x025/grads_daily_CAA
 
 ### Merging three datasets
  
