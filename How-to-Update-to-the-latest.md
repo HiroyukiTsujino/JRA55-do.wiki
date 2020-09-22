@@ -16,6 +16,7 @@
 2. [[Run the river routing model|Run CaMa-Flood]]
 3. [[Extract river discharge data from the output of the river routing model|Extract river discharge]]
 4. [[Remove data around Greenland and Antarctica from the river discharge data|Remove Greenland Antarctica data]]
+5. [[Merge CaMa-Flood, Bamber et al. (2018), and Depoorter et al. (2013) to generate version 1.5|Merge river discharge data]]
 
 # CMORize data in preparation for input4MIPs
 
