@@ -13,6 +13,8 @@
 
 0. [[Preparation for river discharge data processing | Preparation for river data]]
 1. [[Generating input runoff data for the river routing model|Generate input data for river model]]
+2. [[Run the river routing model|Run CaMa-Flood]]
+
 
 # CMORize data in preparation for input4MIPs
 
