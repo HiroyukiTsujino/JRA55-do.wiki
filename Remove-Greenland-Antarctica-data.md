@@ -1,17 +1,19 @@
-## 4. 河川データからグリーンランドと南極を取り去る (参考: #2618 )
+## 4. Remove data from Greenland and Antarctica from the river discharge data
 
-### 処理の流れ
+### Flow of data processing
 
-* runoff_imported ディレクトリで処理を行う
-* data_org ディレクトリに上記の処理で作成されたファイル runoffYYYY.grd を置く（runoff_ice.grd も置いておく（または既にある））
-  * ln -s ../linkdir/river/river_suzuki_v0_6
-* data_Antarctica ディレクトリに CF_025x025.dat, BMF_025x025.dat を置く
-  * ln -s ../linkdir/river/Depoorter_2013_Antarctica/clim025x025 data_Antarctica
-* data_new ディレクトリ（出力先）を準備 
-  * ln -s ../linkdir/river/river_suzuki_v0_6_p1
-* namelist_runoff_update_YYYY を編集
-* ./remove_Grn_Ant_update.sh YYYY を実行
-      (remove_Greenland_Antarctica_update が実行される)
+* Work place is **runoff_imported** directory
+* Create symbolic link to **../linkdir/river/river_suzuki_v0_6** from **data_org** directory.
+  * **river_suzuki_v0_6** is supposed to have runoffYYYY.grd and runoff_ice.grd.
+  * `$ ln -s ../linkdir/river/river_suzuki_v0_6 data_org`
+* Create symbolic link to **../linkdir/river/Decoorter_2013_Antarctica/clim025x025 from **data_Antarctica**
+  * **clim025x025** is supposed tohave CF_025x025.dat and BMF_025x025.dat.
+  * `$ ln -s ../linkdir/river/Depoorter_2013_Antarctica/clim025x025 data_Antarctica`
+* Prepare output directory **data_new** 
+  * ln -s ../linkdir/river/river_suzuki_v0_6_p1 data_new
+* Edit **namelist_runoff_update_YYYY**
+* Execute **./remove_Grn_Ant_update.sh YYYY**
+      (**remove_Greenland_Antarctica_update** is executed, compile this in preparation.)
 
 ### (例) 2016 年のデータの処理
 
