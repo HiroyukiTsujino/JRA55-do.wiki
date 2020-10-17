@@ -1,19 +1,21 @@
-## 3. 河口流出データの抽出
+## 3. Extract diver discharge data
 
-### 作業場所
+### Working place
 
-* CaMa-Flood/Extract_rivmouth ディレクトリ
+* **CaMa-Flood/Extract_rivmouth** directory
 
-### 準備
+### Preparation
 
-* ../OUTPUT に出力先 riv_v1.0_mri を作成
-  * 旧い出力ファイルは消去しておく、或いはoldディレクトリ等にコピーしておく
-* namelist.extract_rivmouth_template を確認
-* mk_runoff_v1.0_mri.F をコンパイルできるかどうか確認しておく(Makefileの調整など)
+* Goto **CaMa-Flood/Extract_rivmouth** directory
+* Create **riv_v1.0_mri** directory in **../OUTPUT**
+  * Save existing riv_v1.0_mri directory by renaming etc.
+* Check contents of  **namelist.extract_rivmouth_template** and give necessary edits.
+* Check **Makefile** to make sure **mk_runoff_v1.0_mri.F** can be compiled.
 
-### 実行
+### Execution
 
-* ./extract_rivmonth_v1_0.sh 2020 2020 （開始年、終了年）
-  * 出力 → ../OUTPUT/riv_v1.0_mri/runoffYYYY.grd, runoffYYYYmon.grd, runoff_ice.grd
-  * /data/htsujino/JRA55-do/river/river_suzuki_v1_0 にコピー
-  * /data/htsujino/JRA55-do/river/river_suzuki_v0_6 からリンクを張る（一続きのデータとしてここに置く）、古いデータは old 以下に移動する。
+* ./extract_rivmonth_v1_0.sh 2020 2020  (start_year, end_year)
+  * output ---> ../OUTPUT/riv_v1.0_mri/runoffYYYY.grd, runoffYYYYmon.grd, runoff_ice.grd
+  * Copy output to ../../linkdir/river/river_suzuki_v1_0. (`$ copy_products_to_jra55do_work.sh YYYY`)
+  * Make symbolic link from ../../linkdir/river/river_suzuki_v0_6 to ../../linkdir/river/river_suzuki_v1_0/runoffYYYY.grd.
+
