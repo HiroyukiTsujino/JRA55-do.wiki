@@ -10,10 +10,10 @@
   * **clim025x025** is supposed tohave CF_025x025.dat and BMF_025x025.dat.
   * `$ ln -s ../linkdir/river/Depoorter_2013_Antarctica/clim025x025 data_Antarctica`
 * Prepare output directory **data_new** 
-  * ln -s ../linkdir/river/river_suzuki_v0_6_p1 data_new
+  * `ln -s ../linkdir/river/river_suzuki_v0_6_p1 data_new`
 * Edit **namelist_runoff_update_YYYY**
 * Execute **./remove_Grn_Ant_update.sh YYYY**
-      (**remove_Greenland_Antarctica_update** is executed, compile this in preparation.)
+  * **remove_Greenland_Antarctica_update** is executed, compile this in preparation.
 
 ### (例) 2016 年のデータの処理
 
