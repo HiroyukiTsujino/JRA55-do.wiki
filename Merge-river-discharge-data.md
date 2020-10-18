@@ -29,8 +29,9 @@
 * Work place is **runoff**
   * Program/namelist: src/separated_runoff_noyrev.F90, namelist.separated_runoff_noyrev_jra55-do-v1_4_template
 <pre>
-    $ separated_runoff_noyrev_sum_v1_4.sh 1958 2019
+    $ ./separated_runoff_noyrev_sum_v1_4.sh 1958 2019
+       output ---> **jra55-do-v1_4-sep** (Increase after year 2000.)
 </pre>
-  * output ---> **jra55-do-v1_4-sep** (Increase after year 2000.)
+
   * GrADs: runoff_comp_v1_3_and_v1_4_latest.gs, greenland_total_ann_v1_3_and_v1_4_latest.gs
-    png files are generated in **figs** directory
+    * png files will be generated in **figs** directory
