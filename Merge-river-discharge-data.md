@@ -2,7 +2,13 @@
 
 ### Make sure that a symbolic link is created to the 2012-2016 mean of Bamber et al. (2018) as the latest year data of discharge from Greenland
 
-* `../linkdir/river/Bamber_et_al_2018_025x025/grads_daily_CAA`
+* Directory is ../linkdir/river/Bamber_et_al_2018_025x025/grads_daily_CAA
+<pre>
+  $ ln -s Bamber_sld_2018_025x025.2019 Bamber_lqd_2018_025x025.YYYY  #  for normal year (liquid)
+  $ ln -s Bamber_sld_2018_025x025.2019 Bamber_sld_2018_025x025.YYYY  #  for normal year (solid ice)
+  $ ln -s Bamber_sld_2018_025x025.2020 Bamber_lqd_2018_025x025.YYYY  #  for leap year (liquid)
+  $ ln -s Bamber_sld_2018_025x025.2020 Bamber_sld_2018_025x025.YYYY  #  for leap year (solid ice)
+</pre>
 
 ### Merging three datasets
  
